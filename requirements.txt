@@ -1,9 +1,8 @@
-numpy
-scipy
-pandas
-scikit-learn
-shapely
-trimesh
-open3d
-pytest
-matplotlib
+﻿numpy>=1.26,<3
+scipy>=1.11
+pandas>=2.1
+scikit-learn>=1.3
+shapely>=2.0
+trimesh>=4.0
+pytest>=8.0
+matplotlib>=3.8
