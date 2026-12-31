@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+scikit-learn
+shapely
+trimesh
+open3d
+pytest
+matplotlib
